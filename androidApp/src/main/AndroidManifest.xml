@@ -222,6 +222,22 @@
         </activity>
 
         <activity
+            android:name="com.metrolist.android.ipod.IpodActivity"
+            android:exported="true"
+            android:label="iPod"
+            android:icon="@mipmap/ic_ipod"
+            android:roundIcon="@mipmap/ic_ipod"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"
+            android:taskAffinity="com.metrolist.ipod"
+            android:theme="@style/Theme.Metrolist">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
             android:name="com.metrolist.android.backup.RestoreRestartActivity"
             android:excludeFromRecents="true"
             android:exported="false"

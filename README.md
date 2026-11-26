@@ -17,6 +17,10 @@ Click wheel, Chicago font, 160×128 grey LCD, backlight, clicker — and every s
 >
 > As with Metrolist itself, using a third-party client for YouTube Music may violate YouTube's Terms of Service. You use it at your own risk.
 
+## Download
+
+Grab the APK from [Releases](https://github.com/Marker284/ipod1g/releases/latest). It is a debug-signed build (package `com.metrolist.music.debug`), so it installs next to a regular Metrolist. Open **iPod** from the launcher and sign in under *Settings → YouTube Account*.
+
 ## What it is
 
 The app adds an **iPod** launcher icon next to Metrolist. It opens a full-screen recreation of the 2001 iPod, driven by a touch click wheel. Underneath, Metrolist does the YouTube Music work: sign-in, library sync, stream extraction, caching and playback.

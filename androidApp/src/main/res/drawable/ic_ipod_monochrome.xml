@@ -1,15 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Themed-icon silhouette: body outline, screen and wheel. -->
+<!-- Themed-icon silhouette matching ic_ipod_foreground: body with the screen and wheel cut out. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <path android:fillColor="#FF000000" android:fillType="evenOdd"
-        android:pathData="M43,24h22a7,7 0,0 1,7 7v46a7,7 0,0 1,-7 7h-22a7,7 0,0 1,-7 -7v-46a7,7 0,0 1,7 -7z
-        M41.5,29h25v20h-25z
-        M54,52.5a13,13 0,1 0,0 26a13,13 0,1 0,0 -26z" />
-    <path android:fillColor="#FF000000" android:fillType="evenOdd"
-        android:pathData="M54,55.5a10,10 0,1 1,0 20a10,10 0,1 1,0 -20z M54,61.5a4,4 0,1 0,0 8a4,4 0,1 0,0 -8z" />
-    <path android:fillColor="#FF000000" android:pathData="M43,34.5h22v3h-22z" />
+    <!-- Scaled so the body corners stay inside the 66-unit safe zone of circular masks. -->
+    <group android:pivotX="54" android:pivotY="54" android:scaleX="0.92" android:scaleY="0.92">
+        <path android:fillColor="#FF000000" android:fillType="evenOdd"
+        android:pathData="M44,22h20a8,8 0,0 1,8 8v48a8,8 0,0 1,-8 8h-20a8,8 0,0 1,-8 -8v-48a8,8 0,0 1,8 -8z
+        M42,26h24a2,2 0,0 1,2 2v18a2,2 0,0 1,-2 2h-24a2,2 0,0 1,-2 -2v-18a2,2 0,0 1,2 -2z
+        M54,53a14,14 0,1 0,0 28a14,14 0,1 0,0 -28z" />
+        <path android:fillColor="#FF000000" android:fillType="evenOdd"
+        android:pathData="M54,56.6a10.4,10.4 0,1 1,0 20.8a10.4,10.4 0,1 1,0 -20.8z M54,62.4a4.6,4.6 0,1 0,0 9.2a4.6,4.6 0,1 0,0 -9.2z" />
+        <path android:fillColor="#FF000000" android:pathData="M42,32.6h24v3h-24z" />
+    </group>
 </vector>
